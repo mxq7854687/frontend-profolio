@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="480" viewBox="0 0 400 480" fill="none">
+  <rect width="400" height="480" fill="#120e0a"/>
+  <g transform="rotate(-11 140 170)">
+    <rect x="36" y="96" width="208" height="148" fill="#f2d7a0"/>
+    <text x="56" y="152" fill="#120e0a" font-family="Impact, Haettenschweiler, sans-serif" font-size="26">HALL</text>
+    <text x="56" y="184" fill="#120e0a" font-family="Georgia, serif" font-size="14"></text>
+  </g><g transform="rotate(8 270 248)">
+    <rect x="166" y="176" width="208" height="148" fill="#e8e4dc"/>
+    <text x="186" y="232" fill="#120e0a" font-family="Impact, Haettenschweiler, sans-serif" font-size="26">LANTERN</text>
+    <text x="186" y="264" fill="#120e0a" font-family="Georgia, serif" font-size="14"></text>
+  </g><g transform="rotate(0 187 376)">
+    <rect x="72" y="312" width="230" height="128" fill="#c45c26"/>
+    <text x="92" y="368" fill="#f2d7a0" font-family="Impact, Haettenschweiler, sans-serif" font-size="26">QUIET</text>
+    <text x="92" y="400" fill="#f2d7a0" font-family="Georgia, serif" font-size="14">DOCK</text>
+  </g>
+  <text x="28" y="460" fill="#c45c26" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="2">say them once</text></svg>

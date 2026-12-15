@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="480" viewBox="0 0 400 480" fill="none">
+  <rect width="400" height="480" fill="#161412"/>
+  <text x="36" y="56" fill="#9c9890" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="2">UNSIGNED</text>
+  <text x="36" y="110" fill="#e8e4dc" font-family="Georgia, Times, serif" font-size="32">Lights 23:10</text>
+  <rect x="36" y="132" width="328" height="1" fill="#e8e4dc" fill-opacity=".12"/>
+  <rect x="36" y="162" width="328" height="52" stroke="#e8e4dc" stroke-opacity=".16"/>
+  <text x="52" y="194" fill="#e8e4dc" font-family="Manrope, sans-serif" font-size="16">22:40  dishes, no phone</text><rect x="36" y="226" width="328" height="52" stroke="#e8e4dc" stroke-opacity=".16"/>
+  <text x="52" y="258" fill="#e8e4dc" font-family="Manrope, sans-serif" font-size="16">23:00  paper book</text><rect x="36" y="290" width="328" height="52" stroke="#e8e4dc" stroke-opacity=".16"/>
+  <text x="52" y="322" fill="#e8e4dc" font-family="Manrope, sans-serif" font-size="16">23:10  lights</text>
+  <text x="36" y="440" fill="#9c9890" font-family="ui-monospace, Menlo, monospace" font-size="12">wake 07:00</text></svg>

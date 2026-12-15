@@ -47,7 +47,7 @@ void main() {
 }
 `;
 
-const geometry = new PlaneGeometry(1, 1, 32, 32);
+const geometry = new PlaneGeometry(1, 1, 16, 16);
 
 function useListingTextures() {
   const [maps, setMaps] = useState<Record<string, Texture>>({});

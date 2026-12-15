@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="480" viewBox="0 0 400 480" fill="none">
+  <rect width="400" height="480" fill="#0a080e"/>
+  <rect width="400" height="48" fill="#000"/>
+  <rect y="432" width="400" height="48" fill="#000"/>
+  <text x="200" y="190" text-anchor="middle" fill="#d8c8e8" font-family="Georgia, Times, serif" font-size="15" font-style="italic">A closed bookshop at night.</text><text x="200" y="218" text-anchor="middle" fill="#d8c8e8" font-family="Georgia, Times, serif" font-size="15" font-style="italic">The bell still rings once.</text>
+  <text x="200" y="310" text-anchor="middle" fill="#e8e4dc" font-family="Georgia, Times, serif" font-size="20">“Take the third shelf.”</text>
+  <text x="200" y="400" text-anchor="middle" fill="#6a6278" font-family="Georgia, Times, serif" font-size="12">12s</text></svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="480" viewBox="0 0 400 480" fill="none">
+  <rect width="400" height="480" fill="#1c1410"/>
+  <circle cx="200" cy="150" r="78" stroke="#c45c26" stroke-width="4"/>
+  <text x="200" y="146" text-anchor="middle" fill="#c45c26" font-family="ui-monospace, Menlo, monospace" font-size="11">BRIM</text>
+  <text x="200" y="178" text-anchor="middle" fill="#e8e4dc" font-family="Georgia, Times, serif" font-size="28">HKD 18k</text>
+  <text x="200" y="280" text-anchor="middle" fill="#e8e4dc" font-family="Georgia, Times, serif" font-size="18">rent  8.4</text><text x="200" y="316" text-anchor="middle" fill="#e8e4dc" font-family="Georgia, Times, serif" font-size="18">food  3.1</text><text x="200" y="352" text-anchor="middle" fill="#e8e4dc" font-family="Georgia, Times, serif" font-size="18">buffer  2.0</text>
+  <text x="200" y="430" text-anchor="middle" fill="#9c9890" font-family="ui-monospace, Menlo, monospace" font-size="12">leave the buffer</text></svg>

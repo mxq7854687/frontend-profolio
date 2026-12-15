@@ -1,0 +1,340 @@
+[
+  {
+    "id": "draft-editor",
+    "name": "Draft Editor",
+    "description": "Tightens grammar, tone, and structure.",
+    "category": "Writing",
+    "creator": "inkroom",
+    "usageCount": 12840,
+    "badge": "Official",
+    "style": "manuscript",
+    "kicker": "inkroom · copy desk",
+    "title": "Could we meet tomorrow?",
+    "lines": [
+      "I was wondering if maybe we could possibly meet tomorrow?",
+      "Could we meet tomorrow?",
+      "cut filler: wondering / maybe"
+    ],
+    "foot": "— @inkroom"
+  },
+  {
+    "id": "meeting-notes",
+    "name": "Meeting Notes",
+    "description": "Turns rough notes into owners, dates, and open questions.",
+    "category": "Writing",
+    "creator": "foldline",
+    "usageCount": 15400,
+    "style": "agenda",
+    "kicker": "FOLD LINE",
+    "title": "Thu standup",
+    "lines": [
+      "Mei — ship copy",
+      "Jon — fix the form",
+      "Open — pricing still TBD"
+    ],
+    "foot": "3 owners"
+  },
+  {
+    "id": "career-coach",
+    "name": "Career Coach",
+    "description": "Helps plan skills and interview practice.",
+    "category": "Advice",
+    "creator": "pathwise",
+    "style": "timeline",
+    "kicker": "PATHWISE",
+    "title": "02",
+    "lines": [
+      "NOW  Behavioral story",
+      "NEXT  Design a cache",
+      "LATER  45-second intro"
+    ],
+    "foot": "one drill"
+  },
+  {
+    "id": "budget-talk",
+    "name": "Budget Talk",
+    "description": "Splits a monthly budget into needs, wants, and a buffer.",
+    "category": "Advice",
+    "creator": "brim",
+    "usageCount": 4300,
+    "style": "stamp",
+    "kicker": "BRIM",
+    "title": "HKD 18k",
+    "lines": [
+      "rent  8.4",
+      "food  3.1",
+      "buffer  2.0"
+    ],
+    "foot": "leave the buffer"
+  },
+  {
+    "id": "study-buddy",
+    "name": "Study Buddy",
+    "description": "Explains a topic step by step.",
+    "category": "Learning",
+    "usageCount": 9021,
+    "badge": "New",
+    "style": "notepad",
+    "kicker": "unsigned notes",
+    "title": "recursion??",
+    "lines": [
+      "split the problem",
+      "smallest case first",
+      "glue the answers"
+    ],
+    "foot": "ask me anything slower"
+  },
+  {
+    "id": "flash-cards",
+    "name": "Flash Cards",
+    "description": "Makes a short card deck from a chapter.",
+    "category": "Learning",
+    "creator": "kiln",
+    "usageCount": 5600,
+    "style": "collage",
+    "kicker": "KILN",
+    "title": "Deck",
+    "lines": [
+      "Q  What is a stack?",
+      "A  Last in, first out",
+      "keep 12 cards"
+    ],
+    "foot": "KILN DRILL"
+  },
+  {
+    "id": "idea-spark",
+    "name": "Idea Spark",
+    "description": "Suggests ideas for gifts, events, and stories.",
+    "category": "Creative",
+    "creator": "sparklab",
+    "usageCount": 3102,
+    "style": "collage",
+    "kicker": "SPARKLAB",
+    "title": "Ideas",
+    "lines": [
+      "GIFT  family recipe book",
+      "EVENT  night market + dessert",
+      "STORY  a key that works at dusk"
+    ],
+    "foot": "SPARKLAB STUDIO"
+  },
+  {
+    "id": "name-forge",
+    "name": "Name Forge",
+    "description": "Offers short names for a product or room.",
+    "category": "Creative",
+    "creator": "sparklab",
+    "usageCount": 1900,
+    "style": "collage",
+    "kicker": "SPARKLAB",
+    "title": "Names",
+    "lines": [
+      "HALL",
+      "LANTERN",
+      "QUIET DOCK"
+    ],
+    "foot": "say them once"
+  },
+  {
+    "id": "trip-planner",
+    "name": "Trip Planner",
+    "description": "Builds a short day-by-day plan.",
+    "category": "Travel",
+    "style": "map",
+    "kicker": "TAIPEI",
+    "title": "3 DAYS",
+    "lines": [
+      "DAY1  Longshan",
+      "DAY2  Palace",
+      "DAY3  Beitou"
+    ],
+    "foot": "walkable days"
+  },
+  {
+    "id": "transit-cheat",
+    "name": "Transit Cheat",
+    "description": "Writes a pocket card for a metro system.",
+    "category": "Travel",
+    "creator": "ferry",
+    "usageCount": 4100,
+    "style": "map",
+    "kicker": "MTR",
+    "title": "OCTOPUS",
+    "lines": [
+      "Tsuen Wan  red",
+      "Island  blue",
+      "exit the letter, not the number"
+    ],
+    "foot": "keep this in Notes"
+  },
+  {
+    "id": "recipe-helper",
+    "name": "Recipe Helper",
+    "description": "Suggests a meal from ingredients you have.",
+    "category": "Cooking",
+    "creator": "pantry",
+    "usageCount": 17420,
+    "badge": "New",
+    "style": "recipe",
+    "kicker": "eggs · rice · veg",
+    "title": "Egg fried rice",
+    "lines": [
+      "warm the rice",
+      "scramble eggs aside",
+      "toss greens last"
+    ],
+    "foot": "— pantry"
+  },
+  {
+    "id": "leftover-remix",
+    "name": "Leftover Remix",
+    "description": "Turns last night’s food into one new plate.",
+    "category": "Cooking",
+    "creator": "pantry",
+    "usageCount": 2200,
+    "style": "recipe",
+    "kicker": "rice · roast · egg",
+    "title": "Rice bowl",
+    "lines": [
+      "reheat rice with oil",
+      "slice the roast thin",
+      "egg on top"
+    ],
+    "foot": "— pantry"
+  },
+  {
+    "id": "code-mentor",
+    "name": "Code Mentor",
+    "description": "Helps debug and explain code.",
+    "category": "Professional",
+    "creator": "stacknote",
+    "badge": "Official",
+    "style": "terminal",
+    "kicker": "sum.ts — stacknote",
+    "title": "error TS7030",
+    "lines": [
+      "function sum(list) {",
+      "  let total = 0",
+      "  for (const n of list) total += n",
+      "}",
+      "fix: return total"
+    ],
+    "foot": "$"
+  },
+  {
+    "id": "pr-reviewer",
+    "name": "PR Reviewer",
+    "description": "Leaves a short review: risk, test, and nit.",
+    "category": "Professional",
+    "creator": "stacknote",
+    "usageCount": 8600,
+    "style": "terminal",
+    "kicker": "pr 1842",
+    "title": "comment",
+    "lines": [
+      "risk: empty list path",
+      "test: one fixture missing",
+      "nit: rename tmp to rows"
+    ],
+    "foot": "stacknote"
+  },
+  {
+    "id": "story-scene",
+    "name": "Story Scene",
+    "description": "Continues a scene from a short setup.",
+    "category": "Roleplay",
+    "usageCount": 640,
+    "style": "letterbox",
+    "kicker": "unsigned scene",
+    "title": "“Take the third shelf.”",
+    "lines": [
+      "A closed bookshop at night.",
+      "The bell still rings once."
+    ],
+    "foot": "12s"
+  },
+  {
+    "id": "debate-partner",
+    "name": "Debate Partner",
+    "description": "Takes the other side for one round.",
+    "category": "Roleplay",
+    "creator": "millnote",
+    "usageCount": 1100,
+    "style": "letterbox",
+    "kicker": "millnote · floor",
+    "title": "Keep the shop open late.",
+    "lines": [
+      "You close at six because staff are tired.",
+      "I will argue the street is just waking."
+    ],
+    "foot": "one round"
+  },
+  {
+    "id": "inbox-triage",
+    "name": "Inbox Triage",
+    "description": "Sorts a mail dump into reply, wait, and drop.",
+    "category": "Productivity",
+    "creator": "quietdesk",
+    "usageCount": 22100,
+    "badge": "Official",
+    "style": "agenda",
+    "kicker": "QUIETDESK",
+    "title": "42 unread",
+    "lines": [
+      "reply  6",
+      "wait   11",
+      "drop   25"
+    ],
+    "foot": "do the six"
+  },
+  {
+    "id": "daily-agenda",
+    "name": "Daily Agenda",
+    "description": "Fits three tasks into a real day.",
+    "category": "Productivity",
+    "creator": "foldline",
+    "usageCount": 8800,
+    "style": "agenda",
+    "kicker": "FOLD LINE",
+    "title": "Tuesday",
+    "lines": [
+      "09:30  write the brief",
+      "14:00  review with Mei",
+      "16:40  walk, no phone"
+    ],
+    "foot": "protect 16:40"
+  },
+  {
+    "id": "sleep-routine",
+    "name": "Sleep Routine",
+    "description": "Builds a 30-minute wind-down from a wake time.",
+    "category": "Wellness",
+    "usageCount": 4700,
+    "style": "agenda",
+    "kicker": "UNSIGNED",
+    "title": "Lights 23:10",
+    "lines": [
+      "22:40  dishes, no phone",
+      "23:00  paper book",
+      "23:10  lights"
+    ],
+    "foot": "wake 07:00"
+  },
+  {
+    "id": "screen-pause",
+    "name": "Screen Pause",
+    "description": "Sets a pause after 50 minutes of screen time.",
+    "category": "Wellness",
+    "creator": "quietdesk",
+    "badge": "New",
+    "style": "timeline",
+    "kicker": "QUIETDESK",
+    "title": "50",
+    "lines": [
+      "NOW  work block",
+      "THEN  8 minute walk",
+      "BACK  next 50"
+    ],
+    "foot": "phone stays down"
+  }
+]

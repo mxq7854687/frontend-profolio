@@ -1,0 +1,52 @@
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 6;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  line-height: 1;
+  text-align: left;
+}
+
+.left,
+.right {
+  height: 100%;
+  background: #0c0c0c;
+  will-change: transform;
+}
+
+.line {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  display: flex;
+  align-items: baseline;
+  gap: 0.35em;
+  margin: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+.word {
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: clamp(1.35rem, 5.6vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  white-space: nowrap;
+  will-change: transform, opacity;
+}
+
+.word:last-child {
+  margin-right: -0.04em;
+}

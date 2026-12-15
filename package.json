@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "cards": "node scripts/generate-cards.mjs",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview"
   },

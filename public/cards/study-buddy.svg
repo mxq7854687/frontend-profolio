@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="480" viewBox="0 0 400 480" fill="none">
+  <rect width="400" height="480" fill="#f3e7b8"/>
+  <line x1="0" y1="72" x2="400" y2="72" stroke="#d7c48a"/><line x1="0" y1="108" x2="400" y2="108" stroke="#d7c48a"/><line x1="0" y1="144" x2="400" y2="144" stroke="#d7c48a"/><line x1="0" y1="180" x2="400" y2="180" stroke="#d7c48a"/><line x1="0" y1="216" x2="400" y2="216" stroke="#d7c48a"/><line x1="0" y1="252" x2="400" y2="252" stroke="#d7c48a"/><line x1="0" y1="288" x2="400" y2="288" stroke="#d7c48a"/><line x1="0" y1="324" x2="400" y2="324" stroke="#d7c48a"/><line x1="0" y1="360" x2="400" y2="360" stroke="#d7c48a"/><line x1="0" y1="396" x2="400" y2="396" stroke="#d7c48a"/><line x1="0" y1="432" x2="400" y2="432" stroke="#d7c48a"/><line x1="0" y1="468" x2="400" y2="468" stroke="#d7c48a"/>
+  <line x1="56" y1="0" x2="56" y2="480" stroke="#e08a8a" stroke-opacity=".7"/>
+  <text x="72" y="64" fill="#5a4630" font-family="Georgia, serif" font-size="26">recursion??</text>
+  <text x="72" y="140" fill="#3a2e22" font-family="Georgia, serif" font-size="18">1. split the problem</text><text x="72" y="188" fill="#3a2e22" font-family="Georgia, serif" font-size="18">2. smallest case first</text><text x="72" y="236" fill="#3a2e22" font-family="Georgia, serif" font-size="18">3. glue the answers</text>
+  <text x="72" y="430" fill="#8a6a40" font-family="Georgia, serif" font-size="14" font-style="italic">ask me anything slower</text></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="480" viewBox="0 0 400 480" fill="none">
+  <rect width="400" height="480" fill="#3a2418"/>
+  <ellipse cx="200" cy="168" rx="110" ry="28" fill="#2a1810"/>
+  <ellipse cx="200" cy="156" rx="70" ry="16" fill="#e8c9a0"/>
+  <circle cx="176" cy="150" r="10" fill="#f0e0b0"/>
+  <circle cx="200" cy="146" r="11" fill="#f0e0b0"/>
+  <circle cx="222" cy="152" r="9" fill="#f0e0b0"/>
+  <rect x="48" y="250" width="304" height="196" fill="#f7efe2"/>
+  <text x="68" y="288" fill="#3a2418" font-family="Georgia, Times, serif" font-size="24">Rice bowl</text>
+  <text x="68" y="318" fill="#8a6a50" font-family="Georgia, Times, serif" font-size="13">rice · roast · egg</text>
+  <text x="68" y="358" fill="#3a2418" font-family="Georgia, Times, serif" font-size="16">1. reheat rice with oil</text><text x="68" y="386" fill="#3a2418" font-family="Georgia, Times, serif" font-size="16">2. slice the roast thin</text><text x="68" y="414" fill="#3a2418" font-family="Georgia, Times, serif" font-size="16">3. egg on top</text>
+  <text x="250" y="430" fill="#8a6a50" font-family="Georgia, Times, serif" font-size="12">— pantry</text></svg>

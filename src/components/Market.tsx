@@ -1,18 +1,19 @@
 import { useMemo, useState } from "react";
-import { categories, filterListings, listings, type Listing } from "../listings";
+import { categories, filterListings, type Listing } from "../listings";
 import { ListingCard } from "./ListingCard";
 import styles from "./Market.module.css";
 
 type MarketProps = {
+  listings: Listing[];
   onOpen: (listing: Listing) => void;
 };
 
-export function Market({ onOpen }: MarketProps) {
+export function Market({ listings, onOpen }: MarketProps) {
   const [category, setCategory] = useState("All");
   const [query, setQuery] = useState("");
   const visible = useMemo(
     () => filterListings(listings, category, query),
-    [category, query],
+    [category, listings, query],
   );
 
   return (

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="480" viewBox="0 0 400 480" fill="none">
+  <rect width="400" height="480" fill="#2a221c"/>
+  <rect x="48" y="36" width="304" height="408" fill="#efe6d6"/>
+  <rect x="78" y="36" width="1" height="408" fill="#d4b4a0"/>
+  <text x="96" y="78" fill="#8a4032" font-family="Georgia, Times, serif" font-size="12" font-style="italic">inkroom · copy desk</text>
+  <text x="96" y="136" fill="#2a221c" font-family="Georgia, Times, serif" font-size="16">I was wondering if maybe</text><text x="96" y="160" fill="#2a221c" font-family="Georgia, Times, serif" font-size="16">we could possibly meet</text><text x="96" y="184" fill="#2a221c" font-family="Georgia, Times, serif" font-size="16">tomorrow?</text>
+  <path d="M96 200h208" stroke="#b42318" stroke-width="1.2"/>
+  <text x="96" y="220" fill="#b42318" font-family="Georgia, Times, serif" font-size="20" font-style="italic">Could we meet tomorrow?</text>
+  <text x="96" y="280" fill="#8a4032" font-family="Georgia, Times, serif" font-size="14">cut filler: wondering / maybe</text>
+  <text x="220" y="400" fill="#b42318" font-family="Georgia, Times, serif" font-size="13">— @inkroom</text></svg>

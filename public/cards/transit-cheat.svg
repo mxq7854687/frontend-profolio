@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="480" viewBox="0 0 400 480" fill="none">
+  <rect width="400" height="480" fill="#1a2420"/>
+  <path d="M0 90h400M0 180h400M0 270h400M0 360h400" stroke="#2c3c36"/>
+  <path d="M70 0v480M160 0v480M250 0v480M340 0v480" stroke="#2c3c36"/>
+  <path d="M72 92c40 18 70 70 92 118 18 40 56 78 110 92" stroke="#d4e8c8" stroke-width="2"/>
+  <circle cx="72" cy="92" r="8" fill="#d4e8c8"/>
+  <circle cx="164" cy="210" r="8" fill="#d4e8c8"/>
+  <circle cx="274" cy="302" r="8" fill="#d4e8c8"/>
+  <circle cx="318" cy="86" r="42" stroke="#c45c26" stroke-width="3"/>
+  <text x="318" y="80" text-anchor="middle" fill="#c45c26" font-family="ui-monospace, Menlo, monospace" font-size="11">MTR</text>
+  <text x="318" y="100" text-anchor="middle" fill="#c45c26" font-family="ui-monospace, Menlo, monospace" font-size="11">OCTOPUS</text>
+  <rect x="90" y="80" width="150" height="36" fill="#1a2420" stroke="#d4e8c8"/>
+  <text x="100" y="103" fill="#d4e8c8" font-family="ui-monospace, Menlo, monospace" font-size="12">Tsuen Wan  red</text><rect x="160" y="190" width="150" height="36" fill="#1a2420" stroke="#d4e8c8"/>
+  <text x="170" y="213" fill="#d4e8c8" font-family="ui-monospace, Menlo, monospace" font-size="12">Island  blue</text><rect x="230" y="300" width="150" height="36" fill="#1a2420" stroke="#d4e8c8"/>
+  <text x="240" y="323" fill="#d4e8c8" font-family="ui-monospace, Menlo, monospace" font-size="12">exit the letter, not the number</text></svg>

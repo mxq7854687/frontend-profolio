@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="480" viewBox="0 0 400 480" fill="none">
+  <rect width="400" height="480" fill="#0b0d0a"/>
+  <rect width="400" height="28" fill="#1a1e18"/>
+  <circle cx="18" cy="14" r="5" fill="#c45c6a"/>
+  <circle cx="36" cy="14" r="5" fill="#c4a24a"/>
+  <circle cx="54" cy="14" r="5" fill="#5a8a5a"/>
+  <text x="74" y="18" fill="#6a7a62" font-family="ui-monospace, Menlo, monospace" font-size="11">pr 1842</text>
+  <text x="24" y="64" fill="#4a5c48" font-family="ui-monospace, Menlo, monospace" font-size="13"> 1</text>
+  <text x="56" y="64" fill="#c8dcc0" font-family="ui-monospace, Menlo, monospace" font-size="13">risk: empty list path</text><text x="24" y="96" fill="#4a5c48" font-family="ui-monospace, Menlo, monospace" font-size="13"> 2</text>
+  <text x="56" y="96" fill="#c8dcc0" font-family="ui-monospace, Menlo, monospace" font-size="13">test: one fixture missing</text><text x="24" y="128" fill="#4a5c48" font-family="ui-monospace, Menlo, monospace" font-size="13"> 3</text>
+  <text x="56" y="128" fill="#c8dcc0" font-family="ui-monospace, Menlo, monospace" font-size="13">nit: rename tmp to rows</text>
+  <text x="24" y="430" fill="#7a9a72" font-family="ui-monospace, Menlo, monospace" font-size="13">comment</text>
+  <text x="24" y="458" fill="#4a5c48" font-family="ui-monospace, Menlo, monospace" font-size="12">stacknote</text></svg>
