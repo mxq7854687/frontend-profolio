@@ -24,3 +24,5 @@ npm run dev
 ```
 
 Open http://localhost:5174.
+
+Live: https://mxq7854687.github.io/frontend-profolio/
