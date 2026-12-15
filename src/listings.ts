@@ -16,7 +16,7 @@ export const listings: Listing[] = catalog.map((item) => ({
   name: item.name,
   description: item.description,
   category: item.category,
-  image: `/cards/${item.id}.svg`,
+  image: `${import.meta.env.BASE_URL}cards/${item.id}.svg`,
   creator: item.creator,
   usageCount: item.usageCount,
   badge: item.badge,
