@@ -1,105 +1,51 @@
-import { useEffect, useState, type PointerEvent } from "react";
-import { agents } from "./agents";
-import { Visual } from "./Visual";
+import { useCallback, useState } from "react";
+import { About } from "./components/About";
+import { Chrome } from "./components/Chrome";
+import { Detail } from "./components/Detail";
+import { Intro } from "./components/Intro";
+import { Market } from "./components/Market";
+import { Stage } from "./components/Stage";
+import { useLenis, useReducedMotion } from "./hooks";
+import type { Listing } from "./listings";
+import { MediaLayerProvider } from "./mediaLayer";
 
 type View = "market" | "about";
 
 export function App() {
+  const reduced = useReducedMotion();
+  useLenis(reduced);
   const [view, setView] = useState<View>("market");
-  const [intro, setIntro] = useState(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      return false;
-    }
-    return sessionStorage.getItem("hall-intro") !== "done";
-  });
+  const [selected, setSelected] = useState<Listing | null>(null);
+  const [intro, setIntro] = useState(
+    () =>
+      !window.matchMedia("(prefers-reduced-motion: reduce)").matches &&
+      sessionStorage.getItem("hall-intro") !== "done",
+  );
 
-  useEffect(() => {
-    if (!intro) {
-      return;
-    }
-    const timer = window.setTimeout(() => {
-      sessionStorage.setItem("hall-intro", "done");
-      setIntro(false);
-    }, 1600);
-    return () => window.clearTimeout(timer);
-  }, [intro]);
+  const finishIntro = useCallback(() => {
+    sessionStorage.setItem("hall-intro", "done");
+    setIntro(false);
+  }, []);
 
-  function onPointerMove(event: PointerEvent<HTMLButtonElement>) {
-    const node = event.currentTarget;
-    const box = node.getBoundingClientRect();
-    node.style.setProperty("--px", `${event.clientX - box.left}px`);
-    node.style.setProperty("--py", `${event.clientY - box.top}px`);
+  function go(next: View) {
+    setView(next);
+    if (next === "about") {
+      setSelected(null);
+    }
   }
 
   return (
-    <>
-      {intro ? (
-        <button className="intro" type="button" onClick={() => setIntro(false)}>
-          <span className="intro-mark">Hall</span>
-          <span className="intro-line">AI marketplace</span>
-        </button>
-      ) : null}
-      <a className="skip" href="#main">
-        Skip to market
-      </a>
-      <header className="chrome">
-        <p className="mark">Hall</p>
-        <p className="place">Hong Kong</p>
-      </header>
+    <MediaLayerProvider active={!reduced}>
+      {intro ? <Intro reduced={reduced} onDone={finishIntro} /> : null}
+      <Stage reduced={reduced} />
+      <Chrome view={view} onView={go} />
       <main id="main">
-        {view === "market" ? (
-          <section className="stage" aria-label="Featured agents">
-            {agents.map((agent) => (
-              <button
-                key={agent.id}
-                type="button"
-                className="tile"
-                onPointerMove={onPointerMove}
-              >
-                <Visual id={agent.id} />
-                <span className="tile-meta">
-                  <span className="tile-tags">
-                    {agent.tags.map((tag) => (
-                      <span key={tag}>{tag}</span>
-                    ))}
-                  </span>
-                  <span className="tile-name">{agent.name}</span>
-                  <span className="tile-line">{agent.line}</span>
-                </span>
-              </button>
-            ))}
-          </section>
-        ) : (
-          <section className="about" aria-labelledby="about-title">
-            <p className="about-kicker">About</p>
-            <h1 id="about-title">Hall</h1>
-            <div className="about-copy">
-              <p>A marketplace of AI agents.</p>
-              <p>
-                Each listing is a tool that retrieves, reviews, or refuses. The
-                work on this page is a frontend design piece, not a live
-                product and not a client case study.
-              </p>
-            </div>
-          </section>
-        )}
+        {view === "market" && !selected ? <Market onOpen={setSelected} /> : null}
+        {view === "market" && selected ? (
+          <Detail listing={selected} onBack={() => setSelected(null)} />
+        ) : null}
+        {view === "about" ? <About /> : null}
       </main>
-      <nav className="dock" aria-label="Site">
-        <button
-          type="button"
-          aria-current={view === "market" ? "page" : undefined}
-          onClick={() => setView("market")}
-        >
-          Market
-        </button>
-        <button
-          type="button"
-          aria-current={view === "about" ? "page" : undefined}
-          onClick={() => setView("about")}
-        >
-          About
-        </button>
-      </nav>
-    </>
+    </MediaLayerProvider>
   );
 }
